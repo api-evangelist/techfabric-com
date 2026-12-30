@@ -1,4 +1,4 @@
-# Databricks Field Guide by TechFabric
+# TechFabric
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Databricks Field Guide by TechFabric is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://techfabric.com/
+TechFabric (Tech Fabric LLC) is a Databricks-exclusive data engineering and AI consultancy. Its senior engineers handle Databricks migrations off Snowflake or Synapse, data engineering, Unity Catalog governance, MLOps and taking AI agents into production. It also publishes the free Databricks Field Guide (databricks.techfabric.com), a tutorial and manual written by its engineers. The guide comes with an MCP server that brings Databricks answers and runnable code into Claude Code, Codex, Cursor and VS Code, and techfabric.com runs a second MCP server for the company's own site.
+
+**Areas:** Company · Databricks · Data Engineering · Artificial Intelligence · Consulting · MCP · Model Context Protocol · Data Platform
+
+## TechFabric on APIs.io
+
+Everything profiled for TechFabric is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/techfabric-com/](https://apis.io/providers/techfabric-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Databricks Field Guide MCP Server](https://apis.io/apis/techfabric-com/databricks-field-guide-mcp/) — Public, read-only MCP server (databricks-field-guide v1.11.1) that serves the Databricks Field Guide to coding agents with no sign-in. Its 18 tools search…
+- [TechFabric Site MCP Server](https://apis.io/apis/techfabric-com/techfabric-site-mcp/) — MCP server for techfabric.com (techfabric-blog v1.6.0). Anyone can search and read the site's posts, services and case studies; TechFabric's own engineers…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Techfabric Com Databricks Field Guide Mcp Tools](https://apis.io/schemas/techfabric-com/techfabric-com-databricks-field-guide-mcp-tools/)
+- [Techfabric Com Site Mcp Tools](https://apis.io/schemas/techfabric-com/techfabric-com-site-mcp-tools/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TechFabric Authentication](https://apis.io/security/techfabric-com/techfabric-com-authentication/)
+- [TechFabric Domain Security](https://apis.io/security/techfabric-com/techfabric-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [TechFabric Scopes](https://apis.io/scopes/techfabric-com/techfabric-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TechFabric Plans Pricing](https://apis.io/plans/techfabric-com/techfabric-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TechFabric Rate Limits](https://apis.io/rate-limits/techfabric-com/techfabric-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.techfabric.com/)
+- [Documentation](https://www.techfabric.com/mcp-servers)
+- [Support](https://www.techfabric.com/contact)
+- [Blog](https://www.techfabric.com/blog)
+- [Terms of service](https://www.techfabric.com/terms-conditions)
+- [Privacy policy](https://www.techfabric.com/privacy-policy)
+- [GitHub](https://github.com/Tech-Fabric)
+
+## API Evangelist rating
+
+**Kin Score 28.2** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 8.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 30.5 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 32.3 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 22.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/techfabric-com/](https://apis.io/providers/techfabric-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TechFabric: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/techfabric-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
